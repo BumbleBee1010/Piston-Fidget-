@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 19.75h | 7 |
+| Week 2 | Tier 1 | 19.5h | 7 |
 
 ## Contents
 
@@ -124,7 +124,7 @@ And then I started cutting. I started by using a small bit of a hacksaw to get t
 
 ### 2026-12-17: # More Problems
 
-**3.25h**
+**3h**
 
 # More Problems
 I took the metal rod into school, thinking they would be able to cut it with one of their large bandsaws/ mitre saw. And they were unable to do that 
