@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 19.25h | 7 |
+| Week 2 | Tier 1 | 19.75h | 7 |
 
 ## Contents
 
@@ -146,7 +146,7 @@ I also found out that diamond speckled tools don't have a hardness rating like m
 
 ### 2026-12-23: # Spinny biy
 
-**2h**
+**2.5h**
 
 # Spinny biy
 The bearing press fitted nicely into the base, but the main body had shrunk so there was some wiggle room ~0.3mm when I measured, I tried multiple way to add width without stopping the bearing from spinning. In the end I ended up using electrical tape which stretched by itself when I pushed the bearing in which seem to grab both bearings and not hinder them spinning. However because the wall are quite thin at the top of the base bit, I think it deformed slightly so it wasn't perfectly circular. So I sanded it being careful to tidy up the resin dust and I also washed the bit after to get rid of it. It now spins relatively smoothly and I am happy with it
